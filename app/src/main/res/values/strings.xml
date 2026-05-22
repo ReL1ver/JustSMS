@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">JustSMS</string>
+    <string name="sms_input_hint">Введите текст SMS</string>
+    <string name="analyze_button">Анализировать</string>
+    <string name="clear_button">Очистить</string>
+    <string name="spam_label">🚫 СПАМ</string>
+    <string name="not_spam_label">✅ НЕ СПАМ</string>
+</resources>
